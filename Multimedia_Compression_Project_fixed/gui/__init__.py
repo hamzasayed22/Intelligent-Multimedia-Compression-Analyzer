@@ -1,1 +1,0 @@
-"""Tkinter graphical user interface."""
