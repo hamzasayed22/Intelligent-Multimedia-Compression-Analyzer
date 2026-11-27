@@ -21,3 +21,4 @@ Modern Academy for Computer Science
 ---
 
 This project was developed as part of the academic coursework for the Fundamentals of Multimedia course.
+  
